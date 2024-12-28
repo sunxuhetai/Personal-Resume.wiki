@@ -3,6 +3,7 @@
 # Preface:
 
 Q:  Why is there this ~~solution~~ personal profile?
+
 A:  There will always be people who have various questions, and my personal profile is just a brief answer to these questions (with some sincere and adventurous nature)
 
 # Main text:
@@ -43,15 +44,17 @@ Favorite books (popular science): Introduction to Algorithms and Scientific Expl
 
 Favorite sport: basically all of them
 
-## Hehe's Experience
+## Happiness
 
 ### Entry: Lucky ones
 
-Yunluo was lucky to have spent his childhood peacefully. The greenhouse takes good care of Yunluo, so sometimes Yunluo still calls herself * * baby**
+Yunluo was lucky to have spent his childhood peacefully. The greenhouse takes good care of Yunluo, so sometimes Yunluo still calls herself **baby**
 
 ### Entry: Guiyang
 
-Yunluo deeply loves Guiyang and everything about Guiyang. People, things, scenery... it used to be like this before, and it's even more like this after that (forgive Yun Luo for playing dumb riddles)
+Yunluo deeply loves Guiyang and everything about Guiyang. People, things, scenery...
+
+It used to be like this before, and it's even more like this after that (forgive Yun Luo for playing dumb riddles)
 
 ### Entry: Play is greater than learning
 
@@ -60,10 +63,12 @@ Yun Luo did not follow the crowd or compete with others, even though his grades 
 ### Entry: Literary Creation
 Just counted data, 863 essays, 37 poems, and 4 novels ("Lucky Boy", "White Mountain and White Water, White Grass and White Flowers", "Rain Ends but Wind Never Dies", "Beyond Time - When Human Stars Shine")
 
-> P.S. "Beyond Time" is a science fiction novel. The first part was completed on December 14, 2024, and the subsequent plot has been planned. It is expected to complete the writing of the second part in the first semester of the second year of high school
+> P.S. "Beyond Time" is a science fiction novel. The novel was completed on December 14, 2024, and the subsequent plot has been planned. It is expected to complete the writing of the second part in the first semester of the second year of high school
 
-##  Experience of not laughing 
-After all, if you don't laugh, don't add any additional text, only write keywords...
+## Sadness
+
+Due to upset memories, only keywords...
+
 Entry: Knees, Solitude, Runaway from Home, Humility, Friends
 
 ## Outlook for the future?
